@@ -24,5 +24,14 @@ Desarrollar en Python un juego de piedra, papel o tijera contra la computadora, 
 ## Diagramas
 El repositorio incluye los diagramas de funcionalidad y de arquitectura.
 
+```mermaid
+flowchart TD
+    J[Jugador] --> M[Menú principal]
+    M --> P[Modos: mejor de 3 o partida libre]
+    P --> R[Ronda: pide jugada y la computadora elige al azar]
+    R --> G[Reglas: decide el ganador]
+    G --> S[Marcador en pantalla]
+```
+
 ## Fecha
- 13 Diciembre de 2026
+ 13 de Diciembre de 2026
